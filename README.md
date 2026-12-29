@@ -23,10 +23,9 @@
 
 | Project | Description |
 |---|---|
-| [**Focus-Track**](https://github.com/sourabhbarwal/IDP) | An Enterprise AI-Native Internal Developer Platform |
-| [**price-watch**](https://github.com/sourabhbarwal/securevault) | A Zero-Knowledge Password Manager & Encrypted Secrets API |
-| [**Log-pulse**](https://github.com/sourabhbarwal/Log-pulse) | A TypeScript project for monitoring and analyzing logs |
-| [**EKO**](https://github.com/sourabhbarwal/EKO) | Crisis communication and aid platform (collaborative build) |
+| [**IDP**](https://github.com/sourabhbarwal/IDP) | An Enterprise AI-Native Internal Developer Platform |
+| [**HirePulse**](https://github.com/sourabhbarwal/HirePulse) | An Event-Driven Multi-Agent Microservices Platform |
+| [**UPI-NPCI Switch**](https://github.com/sourabhbarwal/UPI-Payment) | A Distributed Microservices System |
 
 
 ---
